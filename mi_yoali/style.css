@@ -231,6 +231,7 @@ body {
     width: 82%;
     max-width: 260px;
   }
+}
 
    .music-btn {
   position: fixed;
@@ -254,5 +255,4 @@ body {
 .music-btn:hover {
   background: var(--lilac-soft);
   transform: translateY(-2px);
-}
 }
