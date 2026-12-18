@@ -83,6 +83,33 @@
         </div>
 
       </div>
+
+      <!-- Reproductor de música -->
+<audio id="bg-music" loop>
+  <source src="music/stargazing.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Botón flotante para reproducir / pausar -->
+<button id="music-btn" class="music-btn" aria-label="Reproducir o pausar música">
+  🎵 Escuchar canción
+</button>
+
+<script>
+  const music = document.getElementById('bg-music');
+  const btn = document.getElementById('music-btn');
+  music.volume = 0.5; // Volumen al 50%
+
+  btn.addEventListener('click', () => {
+    if (music.paused) {
+      music.play();
+      btn.textContent = '⏸ Pausar';
+    } else {
+      music.pause();
+      btn.textContent = '🎵 Escuchar canción';
+    }
+  });
+</script>
+      
     </article>
   </main>
 
