@@ -90,8 +90,13 @@
 </audio>
 
 <!-- Botón flotante para reproducir / pausar -->
+<audio id="bg-music" loop>
+  <source src="stargazing.m4a" type="audio/mpeg">
+</audio>
+
+<!-- Botón flotante para reproducir / pausar -->
 <button id="music-btn" class="music-btn" aria-label="Reproducir o pausar música">
-  🎵 Escuchar canción
+  Play 💗
 </button>
 
 <script>
@@ -102,10 +107,10 @@
   btn.addEventListener('click', () => {
     if (music.paused) {
       music.play();
-      btn.textContent = '⏸ Pausar';
+      btn.textContent = 'Pause 💗';
     } else {
       music.pause();
-      btn.textContent = '🎵 Escuchar canción';
+      btn.textContent = 'Play 💗';
     }
   });
 </script>
